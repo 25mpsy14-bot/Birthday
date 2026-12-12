@@ -9,7 +9,6 @@ import { BirthdayLetter } from './components/BirthdayLetter/BirthdayLetter';
 import { GrandFinale } from './components/Finale/GrandFinale';
 import { AudioPlayer } from './components/AudioPlayer/AudioPlayer';
 import { CosmicHUD } from './components/Navigation/CosmicHUD';
-import { birthdayConfig } from './data/birthdayConfig';
 import { Sparkles } from 'lucide-react';
 
 export const App: React.FC = () => {

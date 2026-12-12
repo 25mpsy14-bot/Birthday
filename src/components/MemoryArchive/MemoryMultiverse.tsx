@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { birthdayConfig, MemoryItem } from '../../data/birthdayConfig';
 import { soundEngine } from '../../utils/audioSystem';
-import { Calendar, Maximize2, X, Compass, ChevronLeft, ChevronRight, Film } from 'lucide-react';
+import { Calendar, Maximize2, X, Compass, Film } from 'lucide-react';
 
 export const MemoryMultiverse: React.FC = () => {
   const [activeMemory, setActiveMemory] = useState<MemoryItem | null>(null);

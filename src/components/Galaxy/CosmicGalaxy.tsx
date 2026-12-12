@@ -3,7 +3,7 @@ import * as THREE from 'three';
 import { birthdayConfig, GalaxyWish } from '../../data/birthdayConfig';
 import { soundEngine } from '../../utils/audioSystem';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Sparkles, X, Compass, Key, Play, Film, ChevronLeft, ChevronRight, CheckCircle2, Image as ImageIcon } from 'lucide-react';
+import { X, Compass, Key, Play, Film, ChevronLeft, ChevronRight, CheckCircle2, Image as ImageIcon } from 'lucide-react';
 
 interface CosmicGalaxyProps {
   onDiscoverEgg?: () => void;

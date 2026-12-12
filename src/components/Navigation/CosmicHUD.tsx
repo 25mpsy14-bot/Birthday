@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { birthdayConfig } from '../../data/birthdayConfig';
 import { soundEngine } from '../../utils/audioSystem';
-import { Compass, Menu, X, Sparkles } from 'lucide-react';
+import { Menu, X, Sparkles } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 interface CosmicHUDProps {

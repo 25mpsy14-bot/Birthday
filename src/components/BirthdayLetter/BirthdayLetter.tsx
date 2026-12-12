@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { birthdayConfig } from '../../data/birthdayConfig';
 import { soundEngine } from '../../utils/audioSystem';
-import { Mail, Heart, Sparkles, Feather, ShieldCheck } from 'lucide-react';
+import { Heart, Sparkles, Feather, ShieldCheck } from 'lucide-react';
 
 export const BirthdayLetter: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
